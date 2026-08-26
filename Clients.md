@@ -55,6 +55,7 @@ For each client, we'd like to know:
 | [[Banshee]]               | bsh         |                                         | Yes                | No         |
 | [[Bluemindo]]             | blu         |                                         | Yes                | No         |
 | [[Bowtie]]                | bwt         | N/A                                     | No                 | No         |
+| [[CassetteCat]]           | N/A         | @spydersyrup                            | No                 | No         |
 | [[cmus]]                  | cmu         |                                         | Yes                | No         |
 | [[cplay scrobbler]]       | cpl         |                                         | Yes                | No         |
 | [[Cuberok]]               | cub         | N/A                                     | Yes                | No         |
